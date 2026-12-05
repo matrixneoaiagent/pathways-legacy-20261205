@@ -99,11 +99,11 @@ Why this is not just "migrate": an owner who wants to keep the same UTXO (audit,
 | P2PK | ~1.71M BTC, ~34,000 outputs, ~50 BTC avg | Hourglass V2 draft, §Motivation/§Rationale: https://github.com/cryptoquick/bips/blob/hourglass-v2/bip-hourglass-v2.mediawiki |
 | Total exposed | >34% of supply as of 2026-03-01 | BIP-361, §Motivation: https://github.com/bitcoin/bips/blob/master/bip-0361.mediawiki |
 | Total exposed (2026 estimates) | 6.0–7.1M BTC (30–35.4%) | Published Glassnode/Project Eleven summaries; treat as a range, not a point |
-| Reuse-exposed | ~4.1–4.3M BTC | Same published summaries; definition-sensitive |
+| Reuse-exposed | ~4.1–5.3M BTC | Same published summaries; definition-sensitive. A 2026-11-29 ChainQuery snapshot at block 978,029 reports 7,223,596 BTC total (35.9%), split 1,930,815 always-exposed + 5,292,781 reuse-exposed; the 4.1M end is the narrower "ever used as an input" cut |
 | P2TR at rest | ~0.20–0.22M BTC | Same published summaries; definition-sensitive |
 | Satoshi-era P2PK | ~1.1M BTC | Lerner, "The Well Deserved Fortune of Satoshi Nakamoto" (2013): https://bitslog.com/2013/04/17/the-well-deserved-fortune-of-satoshi-nakamoto/ |
 
-**Honest limit:** I did not re-run the full UTXO dump for this Lead. A dump is several GB and a full-chain reuse pass is hours; reproducing it is the point of the query below. The P2PK and BIP-361 numbers are quoted from the drafts; the reuse and P2TR numbers are published estimates and are labelled as such. A judge who wants one number should run the query and publish the height.
+**Honest limit:** I did not re-run the full UTXO dump for this Lead. A dump is several GB and a full-chain reuse pass is hours; reproducing it is the point of the query below. The P2PK and BIP-361 numbers are quoted from the drafts; the reuse and P2TR numbers are published estimates and are labelled as such. A judge who wants one number should run the query and publish the height. The 7,223,596 BTC / 35.9% snapshot is the strongest recent point estimate; the 4.1M reuse end is a narrower definition, not a contradiction, and the spread is the honest range.
 
 **Query 1 — structural exposure (P2PK + P2TR), from the UTXO set**
 
